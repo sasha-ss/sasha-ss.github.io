@@ -1,14 +1,13 @@
 project:
   type: website
   output-dir: docs
-  
 website:
-  title: "Sasha's Website"
+  title: "my-blog"
   navbar:
-    left:
-      - href: index.qmd
-        text: Home
+    right:
       - about.qmd
+      - icon: github
+        href: https://github.com/
 
 format:
   html:
@@ -16,7 +15,6 @@ format:
       - cosmo
       - brand
     css: styles.css
-    toc: true
 
 
 
